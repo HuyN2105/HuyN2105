@@ -1,60 +1,28 @@
-# 💫 About Me:
-🔭 I'm currently working on personal hobby projects.<br>🤝 I'm looking for help and collaborate in open-source projects to grows myself.<br>🌱 I'm currently an undergraduate of Da Nang University of Science and Technology (DUT) from Viet Nam.
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=huyn2105"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=huyn2105&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=huyn2105&mode=dark&v=2026-11-11" width="100%" alt="Nguyễn Thanh Huy's repositories as a metro map, one line per language" />
+</picture></a>
 
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-## 🌐 Socials:
-<div align="middle">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=huyn2105&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=huyn2105&mode=dark&v=2026-11-11" width="100%" alt="About Nguyễn Thanh Huy: I'm an undergraduate at DUT, also a full-stack developer" />
+</picture>
 
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/huyn_) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/HuyN.2105) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/HuyN.2105) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nguyen-huy-43aa5a323)
+<a href="https://github.com/HuyN2105/Stack-RTC"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=huyn2105&i=0&r=Stack-RTC&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=huyn2105&i=0&r=Stack-RTC&mode=dark&v=2026-11-11" width="49%" alt="Stack-RTC: Account-free group voice chat and a hands-on journey into DSP with C++." /></picture></a> <a href="https://github.com/HuyN2105/Video-Processing-Engine"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=huyn2105&i=1&r=Video-Processing-Engine&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=huyn2105&i=1&r=Video-Processing-Engine&mode=dark&v=2026-11-11" width="49%" alt="Video-Processing-Engine: A high-performance, modern C++ video processing library built from scratch." /></picture></a>
+<a href="https://github.com/HuyN2105/PhysicTesting-Sandbox"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=huyn2105&i=2&r=PhysicTesting-Sandbox&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=huyn2105&i=2&r=PhysicTesting-Sandbox&mode=dark&v=2026-11-11" width="49%" alt="PhysicTesting-Sandbox: HuyN's journey of making physic engine" /></picture></a> <a href="https://github.com/HuyN2105/2D-Sand-Falling-Simulator"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=huyn2105&i=3&r=2D-Sand-Falling-Simulator&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=huyn2105&i=3&r=2D-Sand-Falling-Simulator&mode=dark&v=2026-11-11" width="49%" alt="2D-Sand-Falling-Simulator: " /></picture></a>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=huyn2105&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=huyn2105&mode=dark&v=2026-11-11" width="100%" alt="Languages: C, C++, TypeScript, Java, Go, C#" />
+</picture>
 
-# 💻 Tech Stack:
-<div align="middle">
-  <img src="https://skillicons.dev/icons?i=c" height="40" alt="c logo"  />
-  <img width="7" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="cplusplus logo"  />
-  <img width="7" />
-  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo"  />
-  <img width="7" />
-  <img src="https://skillicons.dev/icons?i=dotnet" height="40" alt="dotnet logo"  />
-  <img width="7" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sdl/sdl-original.svg" height="40" alt="sdl logo"  />
-  <img width="7" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opengl/opengl-original.svg" height="40" alt="opengl logo"  />
-  <img width="7" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/FFmpeg_Logo_new.svg" height="40" alt="opengl logo"  />
-  <img width="7" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="7" />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-  <img width="7" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
-  <img width="7" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="nextjs logo"  />
-  <img width="7" />
-  <img src="https://skillicons.dev/icons?i=express" height="40" alt="express logo"  />
-  <img width="7" />
-  <img src="https://skillicons.dev/icons?i=threejs" height="40" alt="threejs logo"  />
-  <img width="7" />
-  <img src="https://skillicons.dev/icons?i=php" height="40" alt="php logo"  />
-  <img width="7" />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="mongodb logo"  />
-  <img width="7" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="40" alt="firebase logo"  />
-  <img width="7" />
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img width="7" />
-  <img src="https://skillicons.dev/icons?i=flask" height="40" alt="flask logo"  />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=huyn2105&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=huyn2105&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=HuyN2105&theme=one_dark_pro&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=HuyN2105&theme=one_dark_pro&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=HuyN2105&theme=one_dark_pro&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<a href="https://github.com/huyn2105">GitHub</a> · <a href="https://huyn.site">Website</a>
 
----
-[![](https://visitcount.itsvg.in/api?id=HuyN2105&icon=6&color=0)](https://visitcount.itsvg.in)
-
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/HuyN2105) 
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=huyn2105">GitSkins</a></sub>
