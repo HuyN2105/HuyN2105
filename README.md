@@ -7,7 +7,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=huyn2105&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-about?username=huyn2105&mode=dark&v=2026-11-11" width="100%" alt="About Nguyễn Thanh Huy: I'm an undergraduate at DUT, also a full-stack developer" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=huyn2105&mode=dark&v=2026-11-11" width="100%" alt="About Nguyễn Thanh Huy: I'm an undergraduate, also a full-stack developer" />
 </picture>
 
 <a href="https://github.com/HuyN2105/Stack-RTC"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=huyn2105&i=0&r=Stack-RTC&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=huyn2105&i=0&r=Stack-RTC&mode=dark&v=2026-11-11" width="49%" alt="Stack-RTC: Account-free group voice chat and a hands-on journey into DSP with C++." /></picture></a> <a href="https://github.com/HuyN2105/Video-Processing-Engine"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=huyn2105&i=1&r=Video-Processing-Engine&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=huyn2105&i=1&r=Video-Processing-Engine&mode=dark&v=2026-11-11" width="49%" alt="Video-Processing-Engine: A high-performance, modern C++ video processing library built from scratch." /></picture></a>
